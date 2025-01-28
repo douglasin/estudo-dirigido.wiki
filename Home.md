@@ -1,7 +1,7 @@
 ```
-Tutor do projeto: Daniel
+# _Tutor do projeto:_ Daniel
 
-Colaborador 1: Leonardo
-Colaborador 2: André
+## **Colaborador 1:** Leonardo
+### **Colaborador 2:** André
 
 ```
